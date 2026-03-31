@@ -1,0 +1,9 @@
+{
+  "name": "vault-save-api",
+  "version": "1.0.0",
+  "description": "Instagram downloader proxy API for Vault Save",
+  "main": "api/index.js",
+  "engines": {
+    "node": "18.x"
+  }
+}
